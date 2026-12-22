@@ -1,6 +1,6 @@
 # Hi, I'm Nacho 👋
 
-**Frontend Software Engineer · React & React Native · JavaScript / TypeScript**
+**Software Engineer · React & React Native · JavaScript / TypeScript**
 
 - 💼 Software Engineer 2 at **Minsait (Indra)** — building web and mobile banking apps with React
 - 📱 Creator of **[Futty](https://github.com/bonhoff/futty-showcase)**, a React Native app to find players, build teams and book football pitches
